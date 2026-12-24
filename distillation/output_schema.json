@@ -1,0 +1,7 @@
+{
+  "purpose": {"answer": "...", "evidence": ["exact quote(s) from policy"], "certainty": ["explicit", "implied", "not stated"]},
+  "third_party_sharing": {"answer": "...", "evidence": ["..."], "certainty": ["explicit", "implied", "not stated"]},
+  "data_combination": {"answer": "...", "evidence": ["..."], "certainty": ["explicit", "implied", "not stated"]},
+  "sale_or_commercialization": {"answer": "...", "evidence": ["..."], "certainty": ["explicit", "implied", "not stated"]},
+  "retention": {"answer": "...", "evidence": ["..."], "certainty": ["explicit", "implied", "not stated"]}
+}

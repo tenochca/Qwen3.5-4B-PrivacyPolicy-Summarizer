@@ -38,8 +38,6 @@ def main():
     print("Size: ", consolidated_policies.size)
     print("Shape: ", consolidated_policies.shape)
     consolidated_policies = pd.Series(consolidated_policies)
-    print(consolidated_policies.isna().sum())
-    print(consolidated_policies.iloc[268])
     consolidated_policies.to_csv(CONS_POLICY_DATA, header=False)
     #np.savetxt(CONS_POLICY_DATA, consolidated_policies, fmt="%s", encoding="utf-8")
 
