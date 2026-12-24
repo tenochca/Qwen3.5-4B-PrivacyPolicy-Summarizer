@@ -1,0 +1,49 @@
+{
+  "purpose": {
+    "answer": "To verify identity, register and manage accounts, provide customer service, process transactions, research and improve the sites, marketing and promotion (some uses subject to consent), publish voluntary content, meet legal needs, and assess creditworthiness.",
+    "evidence": [
+      "you are deemed to have authorized us to collect, retain and use that Personal Data for the following purposes:  1. verifying your identity;  2. verifying your eligibility to register as a user of the Sites;",
+      "providing you with customer service and responding to your queries, feedback, claims or disputes;  5. to facilitate communication between buyers and sellers on the Sites and processing your transactions on the Sites;",
+      "performing research or statistical analysis in order to improve the content and layout of the Sites, to improve our product offerings and services and for marketing and promotional purposes;",
+      "In addition, we may use your Account Information to determine your credit-worthiness and, in the process of such determination, we may need to make such Account Information available to banks or credit agencies."
+    ],
+    "certainty": "explicit"
+  },
+  "third_party_sharing": {
+    "answer": "Yes: service providers, Alibaba Group affiliates, professional advisers, insurers, law enforcement and regulators, and banks or credit agencies. Third parties receive no identifying data in statistics without permission.",
+    "evidence": [
+      "You further agree that we may disclose and transfer (whether within or outside the jurisdiction of the Alibaba entity that you are contracting with) your Personal Data to service providers engaged by us and/or other affiliated companies of the Alibaba Group to assist us with providing you with our services (including but not limited to data entry, database management, promotions, products and services alerts, delivery services, payment extension services, membership authentication and verification services and logistics services) (\"Service Providers\").",
+      "for the purposes specified at B.1 to B.9 above, your Personal Data to other affiliated companies and/or their designated Service Providers of the Alibaba Group, which comprises a group of companies operating leading online and mobile marketplaces in consumer and business-to-business commerce, as well as cloud computing and other services.",
+      "When necessary we may also disclose and transfer (whether within or outside the jurisdiction of the Alibaba entity that you are contracting with) your Personal Data to our professional advisers, law enforcement agencies, insurers, government and regulatory and other organizations for the purposes specified at B.9 above.",
+      "We may share your Account Information with banks or vendors to enable your transactions on the Sites to be completed.",
+      "We may provide statistical information to third parties, but when we do so, we do not provide personally-identifying information without your permission."
+    ],
+    "certainty": "explicit"
+  },
+  "data_combination": {
+    "answer": "The policy does not clearly say it combines data with outside sources. It collects information at trade shows and events and may involve credit agencies in creditworthiness checks, which suggests some outside data.",
+    "evidence": [
+      "From time to time, we collect information about our users and prospective users during trade shows, industry events and other functions.",
+      "In addition, we may use your Account Information to determine your credit-worthiness and, in the process of such determination, we may need to make such Account Information available to banks or credit agencies."
+    ],
+    "certainty": "implied"
+  },
+  "sale_or_commercialization": {
+    "answer": "No sale of personal data is mentioned. Data is used for the company's and affiliates' marketing (with consent where law requires), and service providers may not use it for their own purposes.",
+    "evidence": [
+      "subject to obtaining your consent in such form as may be required under the applicable law, we (including our affiliated companies and their designated Service Providers (as defined in C.1 below)) may use your name, phone number, residential address, email address, fax number and other data (\"Marketing Data\")",
+      "These Service Providers are under a duty of confidentiality to us and are only permitted to use your Personal Data in connection with the purposes specified at B.1 to B.9 above, and not for their own purposes.",
+      "We may provide statistical information to third parties, but when we do so, we do not provide personally-identifying information without your permission."
+    ],
+    "certainty": "implied"
+  },
+  "retention": {
+    "answer": "Yes, data is retained and activity is recorded, but no retention period is given.",
+    "evidence": [
+      "Any Personal Data supplied by you will be retained by us and will be accessible by our employees, any Service Providers engaged by us and third parties referred to at C.2 and C.3 above, for or in relation to any of the purposes stated in B.1 to B.9 above.",
+      "We record and retain details of users activities on the Sites.",
+      "We record and retain records of users' buying and browsing activities on our platform including but not limited to IP addresses, browsing patterns and buyer behavioral patterns."
+    ],
+    "certainty": "explicit"
+  }
+}

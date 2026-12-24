@@ -1,0 +1,51 @@
+{
+  "purpose": {
+    "answer": "To serve users and personalize content, process subscriptions and billing, fulfill requests and contests, send notices and promotions, provide location services, target advertising, and improve and protect the sites.",
+    "evidence": [
+      "We collect information on the AccuWeather Sites during the registration process and through your use of the AccuWeather Sites for business purposes that will allow us to better and more efficiently serve you.",
+      "Some uses AccuWeather makes of this information are processing and verifying subscriptions, billing, and providing you with up-to-date information on the newest AccuWeather products.",
+      "AccuWeather and its Providers use the information you provide to fulfill your request for products, services, or information, to process and administer your entry in Special Programs, to activate your account, to allow you to access fee-based parts of the AccuWeather Sites, and to allow you to make submissions (e.g., videos, photos) to AccuWeather or its Providers.",
+      "We may also use such information (including PII) to notify you of changes to the AccuWeather Sites; to provide you with weather news, e-mail offers, text message offers, and other promotional opportunities; to provide you with up-to-date information on the newest AccuWeather products and services that may be of interest to you; to handle billing disputes with you; and to tailor our online offerings to your preferences."
+    ],
+    "certainty": "explicit"
+  },
+  "third_party_sharing": {
+    "answer": "Yes. PII and other data may be shared with affiliates, service providers, advertisers, carriers, contest sponsors, law enforcement, and acquirers.",
+    "evidence": [
+      "AccuWeather may share information (including PII) with its affiliates and other third parties, as needed to assist us with the operation, maintenance, and improvement of the AccuWeather Sites, to conduct Special Programs, to fulfill your requests for service, and to allow you to purchase and renew your subscription to any fee-based parts of the AccuWeather Sites.",
+      "AccuWeather may also share information (including PII) with third parties for the placement and management of advertising on the AccuWeather Sites, and in order to serve you with advertisements that may be of interest to you.",
+      "At such times, AccuWeather may disclose your PII to sponsors of the Special Program, and we may or may not describe this to you prior to transferring the data.",
+      "AccuWeather may also be requested to disclose PII to law enforcement authorities or as may be required     by court-ordered subpoena.",
+      "We require all third parties with whom we share information (including PII) that we collect to handle that information in accordance with this privacy policy."
+    ],
+    "certainty": "explicit"
+  },
+  "data_combination": {
+    "answer": "Yes. Registration data is merged into a profile, and use and purchase habits across AccuWeather and provider sites may be combined. A credit report may be obtained in some billing cases.",
+    "evidence": [
+      "Your registration information will be merged with any information you have     already provided ('Profile').",
+      "we may also combine a user's use and purchasing habits through the AccuWeather Sites and our providers' sites to create a personalized user profile so we can tailor the AccuWeather Sites to our users' preferences and enhance the site's offerings (hereinafter 'User Data').",
+      "Under these circumstances, we may be required to share the user's PII to obtain a credit report with a reporting agency or to complete the order processing to serve the user."
+    ],
+    "certainty": "explicit"
+  },
+  "sale_or_commercialization": {
+    "answer": "No direct sale of PII is stated. User Data is treated as a company asset that can be transferred in a sale or merger and used without restriction, and PII is shared for advertising.",
+    "evidence": [
+      "As such, User Data is also considered, a 'customer list', and as such, is a valuable asset to any company subject to legal protection and regulation under federal and state laws as a property interest.",
+      "Such rights customarily include the right to transfer the information during the sale of assets to or merger with third parties, and to routinely share such information with affiliates of AccuWeather.",
+      "Please be advised that this User Data may be stored by AccuWeather or its Providers as 'preferences' or otherwise and used without restriction.",
+      "AccuWeather may also share information (including PII) with third parties for the placement and management of advertising on the AccuWeather Sites, and in order to serve you with advertisements that may be of interest to you."
+    ],
+    "certainty": "implied"
+  },
+  "retention": {
+    "answer": "Data is stored, but no general retention period is given. User Data may be stored and used without restriction, contact correspondence may be kept, and children's data is deleted on notice.",
+    "evidence": [
+      "Please be advised that this User Data may be stored by AccuWeather or its Providers as 'preferences' or otherwise and used without restriction.",
+      "If you contact AccuWeather we may keep a record of that correspondence, and may further prompt you for further information, depending on the nature of the contact.",
+      "If we are notified that a child under 18 has provided personal information, we will delete that information     as soon as reasonably possible."
+    ],
+    "certainty": "implied"
+  }
+}

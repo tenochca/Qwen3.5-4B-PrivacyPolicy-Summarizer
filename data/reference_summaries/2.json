@@ -1,0 +1,58 @@
+{
+  "purpose": {
+    "answer": "To provide and improve services, analytics and site functionality, marketing (including business-to-business), email offers, interest-based and location-based advertising, speed-test performance data products, coupons, and legal and safety needs.",
+    "evidence": [
+      "We only use Personal Information in a way that is compatible with and relevant to the purpose for which it was collected.",
+      "We do this to improve services we offer you, to improve marketing, analytics, or site functionality.",
+      "By combining the information, we are better able to understand our users and to better market services and products to our users.",
+      "We use email addresses to send offers of services or products (and as set forth in the section What We Provide to Third Parties ).",
+      "We use this information to send you interest-based ads."
+    ],
+    "certainty": "explicit"
+  },
+  "third_party_sharing": {
+    "answer": "Yes, extensively: service providers, advertisers, webcast, white-paper and contest sponsors, co-brand partners, licensees of speed-test data, rental or sale of some contact lists, a company acquiring the business, and authorities.",
+    "evidence": [
+      "We provide customer lists, email addresses and other information identified above to third party companies and contractors who provide us with specialized services, such as email message deployment, email address validation, merge-purge (identifying and removing duplicate addresses), subscription fulfillment, customer support and service, research, statistical analysis, data and website hosting, and other data and transaction processing.",
+      "Data collected during the registration process and the actual event may be shared with those Sponsors and others.",
+      "When registration is required in order to receive or view the download, some or all data collected during product registration and/or Ziff Davis website registration may be shared with the vendor (and other third parties) in order to send information related to the topic of the white paper or product download.",
+      "When you use a co-branded service (a service operated with a partner of Ziff Davis), or register or otherwise provide information on a co-branded site, you grant us permission to pass the information collected back to that partner.",
+      "In addition, we make some information collected by our B2B , emedia and Salesify divisions, such as the name of our users, their mailing address, phone number, email addressand in certain circumstances their employer's name, company size and other industry dataavailable on a rental or other basis (e.g. sale) to third party providers of goods and services when such information is provided in connection with webcasts and white papers or other sponsored downloads.",
+      "Some or all Personal Information maintained by Ziff Davis may be subject to transfer to another company in the event of a change of ownership of Ziff Davis or sale of any part of Ziff Davis.",
+      "Subject to applicable law, we reserve the right to release information concerning any user of our sites or services when we have grounds to believe that the user is in violation of our Terms of Use or other published guidelines or engages in (or we have grounds to believe is engaging in) any illegal activity, and to release information in response to court and governmental orders, other enforceable requests from government entities, civil subpoenas, discovery requests and otherwise as required by law."
+    ],
+    "certainty": "explicit"
+  },
+  "data_combination": {
+    "answer": "Yes. It supplements collected data with third-party and outside sources, combines log, IP, device and registration data, and may combine online data with email addresses. Some recipients may add their own data.",
+    "evidence": [
+      "We may also receive Personal Information about you from other sources and add it to the information you have provided to us.",
+      "To improve the quality of some of our services, we may supplement the information we collect with information from third parties, including third party affiliate network operators, referral sources, and social networking sites or services (such as Facebook, Twitter, and LinkedIn).",
+      "We may combine this automatically collected log information with other information we collect about you.",
+      "We use registration and email addresses that you provide together with IP Addresses and other information that we collect as described in this Privacy Policy.",
+      "however in some situations we combine the Online Data with your email address.",
+      "Some of these third parties may combine the Online Data with their own data about you to form a more detailed picture."
+    ],
+    "certainty": "explicit"
+  },
+  "sale_or_commercialization": {
+    "answer": "Yes. It may sell or rent certain contact details from some divisions, may sell or license Online Data, and licenses speed-test results, in some cases with full IP addresses and device identifiers.",
+    "evidence": [
+      "In addition, we make some information collected by our B2B , emedia and Salesify divisions, such as the name of our users, their mailing address, phone number, email addressand in certain circumstances their employer's name, company size and other industry dataavailable on a rental or other basis (e.g. sale) to third party providers of goods and services when such information is provided in connection with webcasts and white papers or other sponsored downloads.",
+      "Please note that we may sell or transfer Online Data to certain third parties such as advertisers who will use this data to serve ads that they believe are relevant to your interests, and who agree to maintain the confidentiality of this information.",
+      "We license the results from all tests run through our Ookla brandincluding speedtest.net, the Speedtest App and the Web Speed feature of the Speedtest browser extensionto third parties.",
+      "Ookla licenses the Online Data collected on Speedtest.net, the Speedtest App and/or the Speedtest browser extension to various companies around the world, including IP addresses (collected on Speedtest.net, the Speedtest App and/or the Speedtest feature of the browser extension only, but not through the Web Speed feature of the extension), and network, hardware and device identifiers and speed results from the tests you take."
+    ],
+    "certainty": "explicit"
+  },
+  "retention": {
+    "answer": "Yes. Retention varies with use and legal requirements, and lasts no longer than a legitimate business need. Online Data is generally kept up to 180 days, restarting on a return visit.",
+    "evidence": [
+      "The time period for which we keep information varies according to the information's use.",
+      "Unless there is a specific legal requirement for us to keep the information, we will retain it for no longer than is necessary to fulfill a legitimate business need.",
+      "Except as may be set forth elsewhere in this Privacy Policy, this Online Data is retained for not more than 180 days after which it shall expire.",
+      "However, the 180 day period may commence again if the same user subsequently visits one of our sites or a partner's site."
+    ],
+    "certainty": "explicit"
+  }
+}

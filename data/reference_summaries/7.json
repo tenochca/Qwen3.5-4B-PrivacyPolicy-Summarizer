@@ -1,0 +1,44 @@
+{
+  "purpose": {
+    "answer": "To personalize and improve the Amazon experience, correct records and ease deliveries, prevent and detect fraud, diagnostics, and offer credit or financial services.",
+    "evidence": [
+      "The information we learn from customers helps us personalize and continually improve your Amazon experience.",
+      "which we use to correct our records and deliver your next purchase or communication more easily;",
+      "which we use to help prevent and detect fraud and to offer certain credit or financial services to some customers.",
+      "We may also collect technical information to help us identify your device for fraud prevention and diagnostic purposes."
+    ],
+    "certainty": "explicit"
+  },
+  "third_party_sharing": {
+    "answer": "Yes, in limited ways: with controlled subsidiaries, with third parties performing services, and with authorities on lawful request. Details of other sharing are referred to but missing from this text.",
+    "evidence": [
+      "We share customer information only as described below and with subsidiaries Amazon.com, Inc. controls that either are subject to this Privacy Notice or follow practices at least as protective as those described in this Privacy Notice.",
+      "As explained here we sometimes provide personal information to third parties to perform services on our behalf.",
+      "We may be required to disclose personal information that we handle under the Privacy Shield in response to lawful requests by public authorities, including to meet national security or law enforcement requirements."
+    ],
+    "certainty": "explicit"
+  },
+  "data_combination": {
+    "answer": "Yes. It receives information from other sources, including carriers, merchants, its Alexa subsidiary and credit bureaus, and uses some to correct its records.",
+    "evidence": [
+      "Examples of information we receive from other sources include updated delivery and address information from our carriers or other third parties, which we use to correct our records and deliver your next purchase or communication more easily;",
+      "and credit history information from credit bureaus, which we use to help prevent and detect fraud and to offer certain credit or financial services to some customers."
+    ],
+    "certainty": "explicit"
+  },
+  "sale_or_commercialization": {
+    "answer": "It says it is not in the business of selling customer information to others.",
+    "evidence": [
+      "Information about our customers is an important part of our business, and we are not in the business of selling it to others."
+    ],
+    "certainty": "explicit"
+  },
+  "retention": {
+    "answer": "No retention period is given. The notice refers to retention under Privacy Shield and says it applies to all information held about the account, implying data is kept.",
+    "evidence": [
+      "participate in the EU-US Privacy Shield Framework regarding the collection, use, and retention of personal information from European Union member countries.",
+      "Unless stated otherwise, our current Privacy Notice applies to all information that we have about you and your account."
+    ],
+    "certainty": "implied"
+  }
+}

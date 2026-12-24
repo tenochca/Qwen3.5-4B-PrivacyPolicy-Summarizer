@@ -1,0 +1,52 @@
+{
+  "purpose": {
+    "answer": "To run, personalize and improve the products, authenticate users, remember preferences, measure and customize content and advertising, handle requests, provide the service, and promote games and send service, administrative and user messages by email.",
+    "evidence": [
+      "6677g may use cookies, web beacons (web bugs), or similar technologies to enhance and personalize your experience on our products, including the following: (a) to operate and improve offerings on our products; (b) to help authenticate you when you are on our products; (c) to remember your preferences and registration information, as applicable; (d) to present and help measure and research the effectiveness of 6677g offerings, advertisements, and email communications; and (e) to customize the content and advertisements provided to you through our products.",
+      "Your email address will only be used for the following purposes: (i) the promotion of (new) games; (ii) service emails (on updates, new design, new features, etc.); (iii) administrative purposes, such as notification of violation of our Terms of Use; (iv) delivering messages you have allowed us to pass on (e.g., from other people in your social network).",
+      "We use personal details and other information to maintain the general and personified content and functionality of our products.",
+      "In addition, we use personal details to make it possible to accommodate your requests, and so that we are able to provide you with service when using (one of) our products and for the purposes set out elsewhere in this Privacy Policy."
+    ],
+    "certainty": "explicit"
+  },
+  "third_party_sharing": {
+    "answer": "Yes. Information may go to engaged service providers, payment providers, and legal authorities; anonymous demographics may go to ad networks; all personal data may transfer with a product transfer. Sharing personal details for marketing requires permission or registration in a specific program. Publicly visible data is accessible to third parties.",
+    "evidence": [
+      "6677g may provide information to any party whose services it engages for the purposes of its normal operations (for example, those partners who assist us by providing technical or operational facilities for our products and so forth).",
+      "We may also supply information to other parties if we are required to do so by law or by a ruling handed down by a court of law.",
+      "You explicitly consent that 6677g may provide personal information collected from you to a PSP for the purpose of the offering of the payment-transaction service whenever you buy something from the Website(s) and that such PSP may use such data for (statistical) analysis of payment transactions.",
+      "6677g may share demographic information (certain anonymous information about you as a user, such as age and country) with certain ad network providers to help them deliver more relevant advertisements through their ad networks.",
+      "6677g does not provide personal details to other parties for commercial, advertising, or marketing purposes, except if you explicitly give us permission to do so, or if doing so is part of a specific program or operation for which you have registered.",
+      "In the event of a transfer of (one of our) products to a third party, we may transfer to such third party all personal information that we collected about you in accordance with this Privacy Policy.",
+      "Your personal data visible on our products (such as any public comments posted by you and/or any data in your profile) are accessible to third parties, and you acknowledge and agree that such third parties are able to copy such information to their own products or other locations."
+    ],
+    "certainty": "explicit"
+  },
+  "data_combination": {
+    "answer": "Yes. The company says it may combine personal data, including email address, with other information collected by or provided to it.",
+    "evidence": [
+      "For optimizing our services and our products, and for the purposes mentioned in this article 2, we are entitled to combine your personal data (including your email address, as applicable) with other information about you collected by or provided to us.",
+      "Personal information that you provide to those sites may be sent to 6677g in order to deliver these services."
+    ],
+    "certainty": "explicit"
+  },
+  "sale_or_commercialization": {
+    "answer": "It does not provide personal details to others for commercial, advertising or marketing purposes without permission or program registration. Anonymous demographics may be shared for ad targeting, and personal information may pass to a buyer of a product. Sale for money is not mentioned.",
+    "evidence": [
+      "6677g does not provide personal details to other parties for commercial, advertising, or marketing purposes, except if you explicitly give us permission to do so, or if doing so is part of a specific program or operation for which you have registered.",
+      "6677g may share demographic information (certain anonymous information about you as a user, such as age and country) with certain ad network providers to help them deliver more relevant advertisements through their ad networks.",
+      "In the event of a transfer of (one of our) products to a third party, we may transfer to such third party all personal information that we collected about you in accordance with this Privacy Policy."
+    ],
+    "certainty": "explicit"
+  },
+  "retention": {
+    "answer": "Yes. Data is stored only as long as necessary for the user's use of the products for the stated purposes; no fixed period is given. Registered users can delete profile data, but cached or copied versions may persist.",
+    "evidence": [
+      "Your personal data will only be stored for a period necessary for your uses of our products for the purposes as described in this Privacy Policy.",
+      "Your personal data will be stored by 6677g.",
+      "Users with a personal profile on our products may review, update, or delete personal data collected by us by clicking on the appropriate link in the personal profile.",
+      "You understand and acknowledge that, even after removal, copies of personal data or content may remain viewable in cached and archived pages, or if other users have copied or stored your personal data or content."
+    ],
+    "certainty": "explicit"
+  }
+}

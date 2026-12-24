@@ -1,0 +1,40 @@
+{
+  "purpose": {
+    "answer": "To provide and improve services and user experience and to recommend content, including news and advertising.",
+    "evidence": [
+      "We collect information to provide you with better service and a more satisfying user experience.",
+      "We collect this information to continuously improve our services, and may provide you with content recommendation services, such as, recommendation of news, advertisings and other content that you are interested in."
+    ],
+    "certainty": "explicit"
+  },
+  "third_party_sharing": {
+    "answer": "Yes. Not without consent for sensitive or personally identifiable information, except as allowed (such as legal requirements). Some non-identifying information may be shared with business partners and publicly.",
+    "evidence": [
+      "We will not share your information with any other companies, organizations or individuals, except as expressly allowed as below:",
+      "Any sensitive personal information (including personally identifiable information, financial and payment information, authentication information, phone book or contact data, collectively known as \"personally identifiable information\") shall not be shared with any other companies, organizations or individuals without your consent or authorization.",
+      "This cooperation may need us to share some user information with our business partners (personally identifiable information not included).",
+      "Probably we may share non-personally identifiable information with our business partners (such as publishers, advertisers, or affiliated websites) and may be publicly available.",
+      "To disclose your information as required by law or administrative regulations, or the disclosure is necessary to comply with legal procedure served on APUS websites;"
+    ],
+    "certainty": "explicit"
+  },
+  "data_combination": {
+    "answer": "Not stated in the policy.",
+    "evidence": [],
+    "certainty": "not stated"
+  },
+  "sale_or_commercialization": {
+    "answer": "Sale is not addressed. The policy limits sharing of identifiable information without consent, allows non-identifying data to go to partners such as advertisers, and uses data for ad recommendations.",
+    "evidence": [
+      "Any sensitive personal information (including personally identifiable information, financial and payment information, authentication information, phone book or contact data, collectively known as \"personally identifiable information\") shall not be shared with any other companies, organizations or individuals without your consent or authorization.",
+      "Probably we may share non-personally identifiable information with our business partners (such as publishers, advertisers, or affiliated websites) and may be publicly available.",
+      "We collect this information to continuously improve our services, and may provide you with content recommendation services, such as, recommendation of news, advertisings and other content that you are interested in."
+    ],
+    "certainty": "implied"
+  },
+  "retention": {
+    "answer": "Not stated in the policy.",
+    "evidence": [],
+    "certainty": "not stated"
+  }
+}

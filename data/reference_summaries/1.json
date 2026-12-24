@@ -1,0 +1,43 @@
+{
+  "purpose": {
+    "answer": "The policy says it does not collect Personal Information. Non-personal information is used to personalize the experience, maintain and develop services, and for marketing and promotion.",
+    "evidence": [
+      "We collect information from you in order to provide corresponding service and better user experience.",
+      "We may use Non-Personal Information only for serving you better as below: 1.To personalize user experience;",
+      "We may use Non- Personal Information to provide, maintain, improve and develop our services;",
+      "We may collect your non-personal information and use them for market and promotion purpose, for example, we may promote or recommend more relevant apps to you."
+    ],
+    "certainty": "explicit"
+  },
+  "third_party_sharing": {
+    "answer": "Partly. It says it does not disclose Personal Information or transfer information to outside parties, but also says non-personal information may be disclosed to trusted partners for promotion. These statements conflict.",
+    "evidence": [
+      "We do not store Personal Information and therefore we do not disclose your Personal Information.",
+      "We do not sell, trade, or otherwise transfer to outside parties your information.",
+      "We may disclose your non-personal information for promotion purpose to our trusted partners who shall comply with this privacy policy and the relevant privacy laws"
+    ],
+    "certainty": "explicit"
+  },
+  "data_combination": {
+    "answer": "It says non-personal information is not combined with Personal Information. It also says third-party information, such as Facebook account information, is accessed through application interfaces.",
+    "evidence": [
+      "We do not combine Non-Personal Information with Personal Information (such as combining your name with your unique User Device number).",
+      "In general, the Applications, the Services and the Site access third party information (such as your Facebook account information) through application interfaces."
+    ],
+    "certainty": "explicit"
+  },
+  "sale_or_commercialization": {
+    "answer": "It says it does not sell or trade information to outside parties, but does use non-personal information for marketing and may disclose it to partners for promotion.",
+    "evidence": [
+      "We do not sell, trade, or otherwise transfer to outside parties your information.",
+      "We may collect your non-personal information and use them for market and promotion purpose, for example, we may promote or recommend more relevant apps to you.",
+      "We may disclose your non-personal information for promotion purpose to our trusted partners who shall comply with this privacy policy and the relevant privacy laws"
+    ],
+    "certainty": "explicit"
+  },
+  "retention": {
+    "answer": "Not stated in the policy.",
+    "evidence": [],
+    "certainty": "not stated"
+  }
+}

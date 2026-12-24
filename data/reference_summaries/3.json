@@ -1,0 +1,29 @@
+{
+  "purpose": {
+    "answer": "Not stated in the policy.",
+    "evidence": [],
+    "certainty": "not stated"
+  },
+  "third_party_sharing": {
+    "answer": "The policy says it describes with whom information may be shared, which suggests sharing occurs, but this text names no recipients.",
+    "evidence": [
+      "This policy (hereinafter the \"Privacy Policy\") describes the types of information we collect when you use 360s services and Software, how we may use that information and with whom we may share it."
+    ],
+    "certainty": "implied"
+  },
+  "data_combination": {
+    "answer": "Not stated in the policy.",
+    "evidence": [],
+    "certainty": "not stated"
+  },
+  "sale_or_commercialization": {
+    "answer": "Not stated in the policy.",
+    "evidence": [],
+    "certainty": "not stated"
+  },
+  "retention": {
+    "answer": "Not stated in the policy.",
+    "evidence": [],
+    "certainty": "not stated"
+  }
+}

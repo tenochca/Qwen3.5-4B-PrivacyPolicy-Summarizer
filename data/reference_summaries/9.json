@@ -1,0 +1,49 @@
+{
+  "purpose": {
+    "answer": "To provide and customize the services (including location-based features and advertising), analyze usage, help users find friends, serve ads, and prevent abuse. The text's main list of purposes is missing.",
+    "evidence": [
+      "we use persistent and session cookies and other similar technologies to: (a) store your username and password; (b) analyze the usage of our sites and Services by collecting the information discussed above; (c) customize the Services to your preferences; and (d) display advertising on the Services.",
+      "may use that information to customize the Services with location-based information, advertising, and features.",
+      "which we will only access to store for your own use, to assist you with inviting friends to join you on the Services, and to notify you when someone you know joins the Services."
+    ],
+    "certainty": "explicit"
+  },
+  "third_party_sharing": {
+    "answer": "Yes. It says it does not sell or share personal information except as the policy provides, which includes analytics providers, ad parties, law enforcement, and public profile content. The list of other sharing cases is missing from the text.",
+    "evidence": [
+      "We don't sell or share any personal information about you with third parties, except as provided in this Privacy Policy.",
+      "The information collected by this technology will be disclosed to or collected directly by these service providers, who use the information to evaluate ASKfm users use of the Services.",
+      "We also allow other third parties (e.g., ad networks/ad exchanges and ad servers such as Google Analytics, DoubleClick and others) to serve tailored ads to you on the Services, and to access their own cookies or similar technologies on your computer, mobile phone, or other device you use to access the Services.",
+      "We may assist the police or other law enforcement agencies with their requests, or produce information in response to legal process where we, in good faith, believe that such disclosure is required by law, or to protect our rights and property, or the safety of individual users or the public, or where otherwise permitted by this Privacy Policy."
+    ],
+    "certainty": "explicit"
+  },
+  "data_combination": {
+    "answer": "Yes. It may obtain information from affiliates and combine it with its own data, and collects information from connected social media accounts.",
+    "evidence": [
+      "We may obtain additional information about you from affiliates and may combine that information with information which we collect from or about you and information derived from any other product or service we or our affiliates provide.",
+      "When you sign in to your account or mobile application with your social media account information, or otherwise connect to your social media account with the Services, you consent to our collection, storage, and use, in accordance with this Privacy Policy, of the information that you choose to make available to us through the social media interface."
+    ],
+    "certainty": "explicit"
+  },
+  "sale_or_commercialization": {
+    "answer": "It says it does not sell personal information except as provided in the policy. Anonymized or de-identified data may be disclosed to others, and data is used for advertising.",
+    "evidence": [
+      "We don't sell or share any personal information about you with third parties, except as provided in this Privacy Policy.",
+      "As a result, our use and disclosure of aggregated and/or de-identified information is not subject to this Privacy Policy, and may be disclosed to others on such basis."
+    ],
+    "certainty": "explicit"
+  },
+  "retention": {
+    "answer": "Yes. Deactivated profiles are kept for possible restoration (ordinarily within 12 months, not guaranteed). After a leave request the account is deleted after 30 days; some logs and backups may take up to 90 days. Some data is kept to prevent abuse or meet legal duties.",
+    "evidence": [
+      "Your profile information will be retained in case you later decide to restore your account.",
+      "You should ordinarily be able to restore your account and the whole of your profile within 12 months of deactivating it but we cannot guarantee that this will always be the case.",
+      "You will be able to reactivate your account by logging back in for a period of 30 days after your request to leave ASKfm is processed. At the end of that period your account will be deleted and all likes which you have added to questions will be removed.",
+      "We will delete your data as soon as reasonably practicable, but in certain cases limited types of data, including log files and backups, may take up to 90 days to be fully deleted.",
+      "we may retain basic account information reasonably necessary to ensure a former user whose account has been terminated for breach of the Terms of Use does not open a new account and profile in further breach of our Terms of Use.",
+      "We may also retain additional information where we reasonably believe that we are legally obligated to do so (such as where such information may be relevant for a law enforcement investigation)."
+    ],
+    "certainty": "explicit"
+  }
+}
