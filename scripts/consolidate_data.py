@@ -11,22 +11,7 @@ from qwen3_5_4b_privacypolicy_summarizer.config import (
 )
 
 
-def process_csv(data_path: Path | str = OPP_115_DIR) -> list[str]:
-    "Extracts policies from opp_115 data"
-
-    policies = []
-    for path in Path(data_path).iterdir():
-        if path.is_file():
-            df = pd.read_csv(path, header=None)
-            policy = df.iloc[:, 3].astype(str)
-            policies.append(policy)
-
-    print(len(policies))
-
-    return policies
-
-
-def process_html(data_path: Path | str = APP_350_DIR):
+def process_html(data_path: Path | str = APP_350_DIR) -> list[str]:
     "extracts policies from app_350 data"
 
     policies = []
@@ -36,14 +21,19 @@ def process_html(data_path: Path | str = APP_350_DIR):
             with open(path, 'r', encoding="latin-1") as file:
                 soup = BeautifulSoup(file.read(), "html.parser")
                 elements = soup.find_all(tags_to_keep)
-                combined_text = " ".join(element.get_text(strip=True) for element in elements)
+                combined_text = " ".join(element.get_text(strip=True, separator=" ") for element in elements)
                 policies.append(combined_text)
 
-    print(len(policies))
+    return policies
 
 def main():
-    opp_policies = process_csv()
-    app_policies = process_html()
+    opp_115_policies = process_html(OPP_115_DIR)
+    app_350_policies = process_html(APP_350_DIR)
+    print(opp_115_policies[0])
+    print("\n\n")
+    print(app_350_policies[0])
+
+
 
 if __name__ == "__main__":
     sys.exit(main())
