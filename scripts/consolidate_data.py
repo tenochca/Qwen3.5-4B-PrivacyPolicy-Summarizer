@@ -1,10 +1,12 @@
 import sys
 from pathlib import Path
 
+from bs4.filter import Any
 import numpy as np
+from numpy._typing import NDArray
 import pandas as pd
-from numpy.dtypes import StringDType
 from bs4 import BeautifulSoup
+from numpy.dtypes import StringDType
 
 from qwen3_5_4b_privacypolicy_summarizer.config import (
     APP_350_DIR,
@@ -13,7 +15,7 @@ from qwen3_5_4b_privacypolicy_summarizer.config import (
 )
 
 
-def process_html(data_path: Path | str = APP_350_DIR) -> list[str]:
+def process_html(data_path: Path | str = APP_350_DIR) -> NDArray[Any]:
     "extracts policies from app_350 data"
 
     policies = []
