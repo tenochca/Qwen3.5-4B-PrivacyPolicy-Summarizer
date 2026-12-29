@@ -1,6 +1,7 @@
 .venv
 data/*
 __pycache__/
+.env
 
 !data/consolidated_policies
 !data/reference_summaries
