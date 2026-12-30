@@ -15,7 +15,6 @@ from qwen3_5_4b_privacypolicy_summarizer.config import (
     APP_350_DIR,
     CONS_POLICY_DATA,
     OPP_115_DIR,
-    DATA_DIR
 )
 
 
@@ -64,21 +63,20 @@ def html_to_markdown(data_path: Path):
                     strip=["img", "svg"]
                 )
 
-                policy = re.sub(r"\n{3,}", "\n\n", markdown_text).strip()
+                policy = re.sub(r"\n{3,}", "\n\n", markdown_text).strip().encode("ascii", "ignore").decode("ascii")
                 policies.append(policy)
 
     return np.array(policies, dtype=StringDType)
 
 
 def main():
-    temp_dir = DATA_DIR / "consolidated_policies" / "policies_md.csv"
     opp_115_policies = html_to_markdown(OPP_115_DIR)
     app_350_policies = html_to_markdown(APP_350_DIR)
     consolidated_policies = np.concatenate((app_350_policies, opp_115_policies))
     print("Size: ", consolidated_policies.size)
     print("Shape: ", consolidated_policies.shape)
     consolidated_policies = pd.Series(consolidated_policies)
-    consolidated_policies.to_csv(temp_dir, header=False)
+    consolidated_policies.to_csv(CONS_POLICY_DATA, header=False)
     #np.savetxt(CONS_POLICY_DATA, consolidated_policies, fmt="%s", encoding="utf-8")
 
 
