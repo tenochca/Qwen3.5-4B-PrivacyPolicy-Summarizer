@@ -8,8 +8,6 @@ def main():
     s = pd.read_csv(DISTILLED_SUM_DATA, header=None).reset_index(drop=True)
     p = pd.read_csv(CONS_POLICY_DATA, header=None).drop(ROWS_TO_REMOVE).reset_index(drop=True)
 
-    p.iloc[:, 1] = p.iloc[:, 1].str.replace("\n", "")
-
     print(s.shape)
     print(s.head)
 
